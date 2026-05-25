@@ -1,0 +1,24 @@
+<html>
+    <head>
+        <title>MyWebsite</title>
+        <style>
+            body {font-family: Arial; margin: 0;}
+            nav {background-color: #333; padding: 10px;}
+            nav a {color: white; margin: 10px; text-decoration: none;}
+            nav a:hover {color: yellow;}
+        </style>
+    </head>
+    <body>
+        <nav>
+            <a href="/">Home</a>
+            <a href="/about/">About Us</a>
+            <a href="/contact/">Contact</a>
+        </nav>
+        <div>
+            {% block content %}
+            {% endblock %}
+
+        </div>
+
+    </body>
+</html>
